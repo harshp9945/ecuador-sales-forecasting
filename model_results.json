@@ -1,0 +1,22 @@
+{
+  "Naive (lag_7)": {
+    "RMSLE": 0.7104,
+    "MAPE": 18.87
+  },
+  "Ridge": {
+    "RMSLE": 0.5497,
+    "MAPE": 20.53
+  },
+  "Random Forest": {
+    "RMSLE": 0.5109,
+    "MAPE": 13.53
+  },
+  "HGB": {
+    "RMSLE": 0.4746,
+    "MAPE": 12.89
+  },
+  "Ensemble (HGB+RF)": {
+    "RMSLE": 0.4843,
+    "MAPE": 12.77
+  }
+}

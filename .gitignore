@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+results/val_predictions_improved.csv
